@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Lune de Miel",
+  "short_name": "Lune de Miel",
+  "description": "Un jeu incrémental doux : des abeilles, un pot de miel, et une Lune à remplir.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2c3f78",
+  "theme_color": "#2c3f78",
+  "categories": [
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icone-ronde.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
